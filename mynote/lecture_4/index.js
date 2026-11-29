@@ -64,7 +64,7 @@ const weatherInformation = async (city) => {
 }
 
 
-// // ow we need to define function informations ok
+///////ow we need to define function informations ok
 const cryptoInfo = {
     type: "function",
     name: "cryptoInformation",
